@@ -26,3 +26,6 @@ To overcome the TOFU limitation and the friction of installing software on every
 * Inventory tracking of authorized modem/AP MAC addresses owned by the business.
 * Rogue DHCP and Evil Twin (fake Wi-Fi) detection.
 * Privacy-first monitoring focused strictly on network infrastructure rather than storing customer personal data (KVKK/GDPR compliance).
+
+## Screenshot
+![Siber Nöbet running](screenshot-normal.png)
