@@ -29,3 +29,4 @@ To overcome the TOFU limitation and the friction of installing software on every
 
 ## Screenshot
 ![Siber Nöbet running](screenshot-normal.png)
+![Siber Nöbet alert](screenshot-alert.png)
